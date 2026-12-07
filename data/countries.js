@@ -156,9 +156,9 @@ window.COUNTRIES = [
   // --- Europe ---
   ["AL","Albania",41,20,null,null,null,null],
   ["AD","Andorra",42.5,1.5,null,null,null,null],
-  ["AT","Austria",47.5,14.5,"Falco","Helden von Heute","New Wave","https://open.spotify.com/embed/track/3gFLIsMbRULAiO9KvGjUfA?utm_source=generator&si=64f4590e40eb458b",null],
+  ["AT","Austria",47.5,14.5,"Falco","Helden von Heute","New Wave","https://open.spotify.com/embed/track/3gFLIsMbRULAiO9KvGjUfA?utm_source=generator&si=dd585a09824749c7"],
   ["BY","Belarus",53,28,null,null,null,null],
-  ["BE","Belgium",50.8,4.5,"Miel Cools","Kom Uit de Kring",null,null],
+  ["BE","Belgium",50.8,4.5,"Miel Cools","Kom Uit de Kring",null,"https://open.spotify.com/track/0cJ8S3L7a7WgpfqvN3ckui?si=b5e0b91773144468"],
   ["BA","Bosnia and Herzegovina",44,18,null,null,null,null],
   ["BG","Bulgaria",43,25,null,null,null,null],
   ["HR","Croatia",45.5,16,null,null,null,null],
