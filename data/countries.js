@@ -104,7 +104,7 @@ window.COUNTRIES = [
   ["VE","Venezuela",8,-66.6,null,null,null,null],
 
   // --- Asia ---
-  ["AF","Afghanistan",33.9,67.7,null,null,null,null],
+  ["AF","Afghanistan",33.9,67.7,"Farhad Darya","Babulale",null,"https://open.spotify.com/track/11iTyQfwZoRFetrY0iBuTC?si=9780815be5b149c3"],
   ["AM","Armenia",40,45,null,null,null,null],
   ["AZ","Azerbaijan",40.3,47.7,null,null,null,null],
   ["BH","Bahrain",26,50.5,null,null,null,null],
@@ -119,7 +119,7 @@ window.COUNTRIES = [
   ["IR","Iran",32.5,54,null,null,null,null],
   ["IQ","Iraq",33,43.5,null,null,null,null],
   ["IL","Israel",31.4,35,null,null,null,null],
-  ["JP","Japan",36.5,138.5,null,null,null,null],
+  ["JP","Japan",36.5,138.5,"Masayoshi Takanaka","Tropic Birds",null,"https://open.spotify.com/track/5o9QOrDxKH9ZlOQgdrWsgw?si=6284dc80326f412f"],
   ["JO","Jordan",31.3,36.8,null,null,null,null],
   ["KZ","Kazakhstan",48,68,null,null,null,null],
   ["KW","Kuwait",29.3,47.6,null,null,null,null],
@@ -166,7 +166,7 @@ window.COUNTRIES = [
   ["CZ","Czechia",49.8,15.5,null,null,null,null],
   ["DK","Denmark",56,10,null,null,null,null],
   ["EE","Estonia",59,26,null,null,null,null],
-  ["FI","Finland",64,26,"Cessna","Summer Boy Winter Girl",null,"https://open.spotify.com/track/6PfPKFyPy8wRx6kZiasJK1?si=443b75a80eb04d7e"],
+  ["FI","Finland",64,26,"Cessna","Summer Boy Winter Girl",null,"https://open.spotify.com/track/6PfPKFyPy8wRx6kZiasJK1?si=443b75a80eb04d7e","I was looking for Sudanese music, searching for radio stations based in Khartoum. I found Radio Khartoum, based in Berkeley, California. A dead end in terms of Sudanese music, but it did lead me to find Cessna, a very likeable finnish indie rock group from the 90s. It was either this or Children of Bodom."],
   ["FR","France",46.5,2.5,null,null,null,null],
   ["DE","Germany",51,10,null,null,null,null],
   ["GR","Greece",39,22,null,null,null,null],
