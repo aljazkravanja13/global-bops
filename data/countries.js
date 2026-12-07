@@ -99,7 +99,7 @@ window.COUNTRIES = [
   ["VC","Saint Vincent and the Grenadines",13.2,-61.2,null,null,null,null],
   ["SR","Suriname",4.2,-55.9,null,null,null,null],
   ["TT","Trinidad and Tobago",10.5,-61.3,null,null,null,null],
-  ["US","United States",39.8,-98.6,null,null,null,null],
+  ["US","United States",39.8,-98.6,"The Beach Boys","California Girls",null,"https://open.spotify.com/track/6bJuuCtXYiwOcKT9s8uRh8?si=386c3ca5d3274d25"],
   ["UY","Uruguay",-32.8,-56,null,null,null,null],
   ["VE","Venezuela",8,-66.6,null,null,null,null],
 
