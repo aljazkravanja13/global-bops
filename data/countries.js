@@ -83,7 +83,7 @@ window.COUNTRIES = [
   ["EC","Ecuador",-1.5,-78.5,null,null,null,null],
   ["SV","El Salvador",13.8,-88.9,null,null,null,null],
   ["GD","Grenada",12.1,-61.7,null,null,null,null],
-  ["GL","Greenland",67,-21.7,null,null,null,null],
+  ["GL","Greenland",67,-21.7,"Sumé","Imigassaq",null,"https://open.spotify.com/track/3JgQKu9OeSmSirYI9XyOLP?si=6741231d1c584469"],
   ["GT","Guatemala",15.7,-90.4,null,null,null,null],
   ["GY","Guyana",4.8,-58.9,null,null,null,null],
   ["HT","Haiti",19,-72.7,null,null,null,null],
@@ -104,7 +104,7 @@ window.COUNTRIES = [
   ["VE","Venezuela",8,-66.6,null,null,null,null],
 
   // --- Asia ---
-  ["AF","Afghanistan",33.9,67.7,"Farhad Darya","Babulale",null,"https://open.spotify.com/track/11iTyQfwZoRFetrY0iBuTC?si=9780815be5b149c3"],
+  ["AF","Afghanistan",33.9,67.7,"Farhad Darya","Babulale",null,"https://open.spotify.com/track/1VgEWhn2hj8NNgWEIdhvUF?si=40b106dd70ac49eb"],
   ["AM","Armenia",40,45,null,null,null,null],
   ["AZ","Azerbaijan",40.3,47.7,null,null,null,null],
   ["BH","Bahrain",26,50.5,null,null,null,null],
@@ -198,7 +198,7 @@ window.COUNTRIES = [
   ["SE","Sweden",62,15,null,null,null,null],
   ["CH","Switzerland",46.8,8.2,null,null,null,null],
   ["UA","Ukraine",49,31,null,null,null,null],
-  ["GB","United Kingdom",54,-2,null,null,null,null],
+  ["GB","United Kingdom",54,-2,"Joe Strummer & the Mescaleros","Global a Go-Go",null,"https://open.spotify.com/track/35ZKhNZuQa5JVZ07SvJMSh?si=6b42be9ec76d48bf"],
   ["VA","Vatican City",41.9,12.45,null,null,null,null],
 
   // --- Oceania ---
