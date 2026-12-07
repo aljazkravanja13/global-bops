@@ -173,7 +173,7 @@ window.COUNTRIES = [
   ["HU","Hungary",47,19,null,null,null,null],
   ["IS","Iceland",65,-18,null,null,null,null],
   ["IE","Ireland",53.5,-8,null,null,null,null],
-  ["IT","Italy",42.8,12.5,null,null,null,null],
+  ["IT","Italy",42.8,12.5,"Franco Battiato","Voglio Vederti Danzare",null,"https://open.spotify.com/track/0Yncd2CxjjlWLrIukzsk2M?si=dc186031d43842df"],
   ["XK","Kosovo",42.6,20.9,null,null,null,null],
   ["LV","Latvia",57,25,null,null,null,null],
   ["LI","Liechtenstein",47.15,9.5,null,null,null,null],
