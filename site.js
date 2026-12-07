@@ -63,14 +63,14 @@ function countryAt(u, v) {
 // ===== detail card =====
 const detail = document.getElementById('detail');
 // embedded Spotify player when a direct URL is given, else a search link
+// embedded Spotify player for every detail card: direct URL when available, else embed search
 function spotifyBlock(artist, title, url) {
   const m = url && url.match(/open\.spotify\.com\/(track|album|playlist|episode|show)\/([A-Za-z0-9]+)/);
-  if (m) {
-    return '<iframe class="embed" src="https://open.spotify.com/embed/' + m[1] + '/' + m[2]
-      + '" width="100%" height="152" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Spotify player"></iframe>';
-  }
-  return '<a class="link" target="_blank" rel="noopener" href="https://open.spotify.com/search/'
-    + encodeURIComponent(artist + ' ' + title) + '">Find on Spotify</a>';
+  const src = m
+    ? 'https://open.spotify.com/embed/' + m[1] + '/' + m[2]
+    : 'https://open.spotify.com/embed/search/' + encodeURIComponent(artist + ' ' + title);
+  return '<iframe class="embed" src="' + src
+    + '" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Spotify player"></iframe>';
 }
 function showDetail(r) {
   if (!r) return;
