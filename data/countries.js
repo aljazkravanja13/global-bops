@@ -10,11 +10,11 @@
 
 window.COUNTRIES = [
   // --- Africa ---
-  ["DZ","Algeria",28,2.6,"Rachid Taha","Ecoute Moi Camerade",null,null],
+  ["DZ","Algeria",28,2.6,"Rachid Taha","Ecoute Moi Camerade",null,"https://open.spotify.com/track/6NTa3xkB3SF1XnfiVJyN96?si=a9fd57ee07e8466d"],
   ["AO","Angola",-12.5,17.5,null,null,null,null],
   ["BJ","Benin",9.5,2.3,null,null,null,null],
   ["BW","Botswana",-22,24,null,null,null,null],
-  ["BF","Burkina Faso",12.3,-1.6,"Amadou Balaké","Whisky et Coca-Cola",null,null],
+  ["BF","Burkina Faso",12.3,-1.6,"Amadou Balaké","Whisky et Coca-Cola",null,"https://open.spotify.com/track/5wlbbMZlYzPZ9UPyx6oaf2?si=9d5f508550f04667"],
   ["BI","Burundi",-3.4,29.9,null,null,null,null],
   ["CV","Cabo Verde",16.5,-24,null,null,null,null],
   ["CM","Cameroon",5.7,12.7,null,null,null,null],
@@ -32,7 +32,7 @@ window.COUNTRIES = [
   ["ET","Ethiopia",8.6,39.6,null,null,null,null],
   ["GA","Gabon",-0.6,11.8,null,null,null,null],
   ["GM","Gambia",13.4,-15.4,null,null,null,null],
-  ["GH","Ghana",7.9,-1,null,null,null,null],
+  ["GH","Ghana",7.9,-1,"Gyedu-Blay Ambolley","Wake Up Africa",null,"https://open.spotify.com/track/2TbJqgw7VAyo6w2fqITixS?si=ec8ea93904854821"],
   ["GN","Guinea",10.4,-10.9,null,null,null,null],
   ["GW","Guinea-Bissau",12,-15,null,null,null,null],
   ["KE","Kenya",0.2,37.9,null,null,null,null],
@@ -48,7 +48,7 @@ window.COUNTRIES = [
   ["MZ","Mozambique",-17,35,null,null,null,null],
   ["NA","Namibia",-22,17,null,null,null,null],
   ["NE","Niger",17.6,8.1,null,null,null,null],
-  ["NG","Nigeria",9.1,8.7,"William Onyeabor","I Need You All My Life","A",null],
+  ["NG","Nigeria",9.1,8.7,"William Onyeabor","I Need You All My Life","A","https://open.spotify.com/track/0DqKFWLbGRORRQj5u3ozPR?si=8020f184a282466e"],
   ["RW","Rwanda",-2,29.9,null,null,null,null],
   ["ST","São Tomé and Príncipe",0.2,6.6,null,null,null,null],
   ["SN","Senegal",14.5,-14.5,null,null,null,null],
@@ -156,7 +156,7 @@ window.COUNTRIES = [
   // --- Europe ---
   ["AL","Albania",41,20,null,null,null,null],
   ["AD","Andorra",42.5,1.5,null,null,null,null],
-  ["AT","Austria",47.5,14.5,"Falco","Helden von Heute","New Wave","https://open.spotify.com/embed/track/3gFLIsMbRULAiO9KvGjUfA?utm_source=generator&si=dd585a09824749c7"],
+  ["AT","Austria",47.5,14.5,"Falco","Helden von Heute","New Wave","https://open.spotify.com/track/2JT6RdmoR8L6yPHwVcvwZO?si=4791e7ae75f64333"],
   ["BY","Belarus",53,28,null,null,null,null],
   ["BE","Belgium",50.8,4.5,"Miel Cools","Kom Uit de Kring",null,"https://open.spotify.com/track/0cJ8S3L7a7WgpfqvN3ckui?si=b5e0b91773144468"],
   ["BA","Bosnia and Herzegovina",44,18,null,null,null,null],
