@@ -81,7 +81,8 @@ function showDetail(r) {
     detail.innerHTML = '<span class="x" onclick="this.parentElement.style.display=\'none\'">&#10005;</span>'
       + '<h3>' + flag(row[0]) + ' ' + row[1] + '</h3>'
       + '<div class="song">' + row[4] + ' &#8212; ' + row[5] + '</div>'
-      + (row[6] ? '<div class="genre">' + row[6] + '</div>' : '')
+       + (row[6] ? '<div class="genre">' + row[6] + '</div>' : '')
+      + (row[8] ? '<div class="note">' + row[8] + '</div>' : '')
       + spotifyBlock(row[4], row[5], row[7]);
   } else {
     detail.innerHTML = '<span class="x" onclick="this.parentElement.style.display=\'none\'">&#10005;</span>'
