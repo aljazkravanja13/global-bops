@@ -79,6 +79,8 @@ button, select, input, textarea { font-family: inherit; }
   .surprise:hover { background: #A83E3E; color: #fff; }
   .stage { position: relative; height: min(84vh, 900px); }
   .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
+/* ---- globe background (shows through the transparent globe canvas) ---- */
+#gview { background: #fff url('data/background.png') center / cover no-repeat; }
   .tip { position: absolute; background: rgba(44,82,102,.92); color: #fff; font-size: 13px; padding: 4px 12px;
       border-radius: 999px; pointer-events: none; display: none; z-index: 6; white-space: nowrap; }
   .detail { position: absolute; left: 16px; top: 16px; background: #fff; border: 4px solid #44652F; border-radius: 16px;
