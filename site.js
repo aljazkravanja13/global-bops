@@ -414,7 +414,7 @@ const glPlus = (function () {
     const pcx = probe.getContext('webgl') || probe.getContext('experimental-webgl');
     if (!pcx) throw new Error('no webgl');
     T = THREE;
-    renderer = new T.WebGLRenderer({ canvas: gview, antialias: true });
+    renderer = new T.WebGLRenderer({ canvas: gview, antialias: true, alpha: true });
     renderer.setClearColor(0xffffff, 0);
     scene = new T.Scene();
     camera = new T.PerspectiveCamera(FOV, gview.width / gview.height, 0.1, 50);
