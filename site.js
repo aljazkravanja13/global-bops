@@ -415,7 +415,7 @@ const glPlus = (function () {
     if (!pcx) throw new Error('no webgl');
     T = THREE;
     renderer = new T.WebGLRenderer({ canvas: gview, antialias: true });
-    renderer.setClearColor(0xffffff, 1);
+    renderer.setClearColor(0xffffff, 0);
     scene = new T.Scene();
     camera = new T.PerspectiveCamera(FOV, gview.width / gview.height, 0.1, 50);
     camera.position.z = dist;
@@ -507,8 +507,8 @@ const glPlus = (function () {
   }
   function draw2D() {
     const w = gview.width, h = gview.height;
-    c2.fillStyle = '#fff';
-    c2.fillRect(0, 0, w, h);
+    c2.clearRect(0, 0, w, h);
+    c2.clearRect(0, 0, w, h);
     if (!srcData || !SW) return;
     const step = 2; // paint at half resolution
     const img = c2.createImageData(Math.ceil(w / step), Math.ceil(h / step));
