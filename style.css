@@ -72,6 +72,8 @@ button, select, input, textarea { font-family: inherit; }
       max-width: 230px; -webkit-appearance: none; appearance: none;
       background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%232C5266' stroke-width='1.6'/%3E%3C/svg%3E");
       background-repeat: no-repeat; background-position: right 10px center; }
+.note { font-size: 13px; font-style: italic; color: #7D9E57;
+        margin-top: 7px; line-height: 1.45; }
   .surprise { border: 2px solid #A83E3E; color: #A83E3E; background: #fff; font-weight: 600;
       font-size: 13.5px; padding: 6px 16px; height: 34px; border-radius: 999px; cursor: pointer; }
   .surprise:hover { background: #A83E3E; color: #fff; }
