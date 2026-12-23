@@ -81,14 +81,14 @@ button, select, input, textarea { font-family: inherit; }
   .surprise:hover { background: #A83E3E; color: #fff; }
   .stage { position: relative; height: min(84vh, 900px); }
   .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
-/* ---- full-screen background (Explore tab only), white strip on top ---- */
+html { position: relative; }   /* new: makes the pseudo stretch to the full document height */
 body::before {
   content: '';
-  position: fixed;
+  position: absolute;          /* changed from fixed */
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(to bottom, #fff 0px, #fff 170px, rgba(255,255,255,0) 170px, rgba(255,255,255,0) 100%),
+    linear-gradient(to bottom, #fff 0px, #fff 200px, rgba(255,255,255,0) 200px, rgba(255,255,255,0) 100%),
     url('data/background.png') center / cover no-repeat;
 }
 body:has(#page-explore.active)::before { display: block; }
