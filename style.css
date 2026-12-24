@@ -1,25 +1,25 @@
 
 @font-face {
   font-family: 'DIN 1451';
-  src: url('data/fette-engschrift.ttf') format('truetype');
+  src: url('data/fette-engschrift.ttf');
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: 'DIN 1451';
-  src: url('data/fette-engschrift.ttf') format('truetype');
+  src: url('data/fette-engschrift.ttf');
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
   font-family: 'DIN 1451';
-  src: url('data/fette-engschrift.ttf') format('truetype');
+  src: url('data/fette-engschrift.ttf');
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: 'Johnston-ish';
-  src: url('data/johnston-ish.ttf') format('truetype');
+  src: url('data/johnston-ish.ttf');
   font-weight: 400;
   font-display: swap;
 }
